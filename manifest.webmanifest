@@ -1,0 +1,16 @@
+{
+  "name": "Rilievo Misure — Ellesse Rappresentanze",
+  "short_name": "Rilievi Ellesse",
+  "description": "Rilievo misure serramenti — Ellesse Rappresentanze di Lelio Silipigni",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1730",
+  "theme_color": "#0d1730",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
